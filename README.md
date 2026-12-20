@@ -1,0 +1,28 @@
+# Isomorph plugin for Claude Code and Codex
+
+Employees build internal apps with Claude Code, Codex or Cursor. Isomorph is how they share them: hosting, company sign-in and IT approval.
+
+Install the plugin, open your app's folder and say: "Put this app on Isomorph as a private preview so my team can try it." The agent sets everything up and gives you the preview link. You only sign in.
+
+## What the plugin leads your agent to do
+
+The plugin is one skill: Isomorph's rules for building and sharing an app, plus a short bootstrap. It has no hooks, no MCP server and no scripts of its own. Following it, your agent will:
+
+- **Install the `isomorph` command-line tool** from npm (`npm install --global @isomorph.ai/cli`, Node.js 22 or later). It asks before installing or upgrading Node.js and never uses `sudo`.
+- **Open a sign-in page.** `isomorph setup <work-email>` finds your company and gives you a link to sign in with your company account. You sign in in your own browser; the agent never asks for a password, token or key. If your company is not on Isomorph yet, it gives you the page to create a free workspace.
+- **Let Claude Code and Codex run `isomorph` without asking each time.** `setup` writes an allow rule for `isomorph` commands into their settings, and installs the same Isomorph skill for Claude Code, Codex and Cursor. The agent tells you this before running it. The Cursor editor keeps its own allowlist: add `isomorph` to its command allowlist in Cursor Settings if you want the same there. Delete the rule to undo it.
+- **Send your app's source to Isomorph.** When you deploy, the app's files go to Isomorph and are kept in your company's code repository. For an app rebuilt on Isomorph from an existing one, the original source is already sent when the rebuilt app is first run or checked while signed in. Files that only hold secrets (such as `.env` and private keys) are left out.
+
+Where data goes and how long it is kept: https://isomorph.ai/privacy/
+
+## Example prompts
+
+- "Put this app on Isomorph as a private preview so my team can try it"
+- "Build a simple expense tracker for my team on Isomorph and give me a preview link"
+- "Who can open my Isomorph app?"
+
+## Versions
+
+The rules in `skills/isomorph/` are a copy of the guide in the `isomorph` tool, written by `scripts/sync-agent-docs.mjs` in isomorph-website. When the guide changes in a way agents should see, the copy is refreshed and the plugin's version goes up.
+
+Help: https://isomorph.ai/book.html
