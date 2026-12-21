@@ -1,0 +1,25 @@
+{
+  "name": "isomorph",
+  "version": "1.0.1",
+  "description": "Employees build internal apps with Claude Code, Codex or Cursor. Isomorph is how they share them: hosting, company sign-in and IT approval.",
+  "author": { "name": "Fourier AI Inc.", "url": "https://isomorph.ai" },
+  "homepage": "https://isomorph.ai",
+  "repository": "https://github.com/Fourier-Labs-AI/isomorph-agent-plugin",
+  "license": "MIT",
+  "keywords": ["isomorph", "internal apps", "deploy", "company sign-in", "preview"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Isomorph",
+    "shortDescription": "Put internal apps on a private link for your team",
+    "longDescription": "Use Isomorph to put an app you built with Codex on a private preview link that only people at your company can open, with company sign-in and IT approval before production. Runs the isomorph CLI on your computer.",
+    "developerName": "Fourier AI Inc.",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "defaultPrompt": ["Put this app on Isomorph as a private preview so my team can try it."],
+    "websiteURL": "https://isomorph.ai",
+    "privacyPolicyURL": "https://isomorph.ai/privacy/",
+    "termsOfServiceURL": "https://isomorph.ai/terms/",
+    "brandColor": "#00A76A"
+  },
+  "extensions": { "com.openai": { "requires_local_executor": true } }
+}

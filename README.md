@@ -26,3 +26,13 @@ Where data goes and how long it is kept: https://isomorph.ai/privacy/
 The rules in `skills/isomorph/` are a copy of the guide in the `isomorph` tool, written by `scripts/sync-agent-docs.mjs` in isomorph-website. When the guide changes in a way agents should see, the copy is refreshed and the plugin's version goes up.
 
 Help: https://isomorph.ai/book.html
+
+## Install in Codex
+
+```bash
+codex plugin marketplace add Fourier-Labs-AI/isomorph-agent-plugin && codex plugin add isomorph@isomorph
+```
+
+Then start a new Codex session in your app's folder and say: "Put this app on Isomorph as a private preview so my team can try it."
+
+**For IT admins:** a ChatGPT workspace admin can import this repository as a marketplace and publish the Isomorph plugin to everyone in the workspace.
