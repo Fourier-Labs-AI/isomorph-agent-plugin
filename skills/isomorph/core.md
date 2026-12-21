@@ -129,7 +129,7 @@ In a chat app (Claude or ChatGPT on the web or desktop), a command that runs for
 
 ## Error codes
 
-- `CONFIG_REQUIRED`: `isomorph connect <work-email>`, or from `health`: upgrade the CLI, then connect again; `AUTH_REQUIRED`: `isomorph login`.
+- `CONFIG_REQUIRED`: `isomorph setup <work-email>` (SKILL.md), or from `health`: upgrade the CLI, then `isomorph connect` again; `AUTH_REQUIRED`: `isomorph login`.
 - `CHECKS_FAILED`: fix `.isomorph/check-report.json`; action errors: `.isomorph/local/check-runtime.log`. Rerun.
 - `COVERAGE_REQUIRED`: a warning; the named tests are missing.
 - `QUICK_NOT_ALLOWED`: run the same deploy without `--quick`; `FULL_CHECK_REQUIRED`: deploy with `--full`, then `isomorph share` again, or promote the new preview (no `--operation`).
