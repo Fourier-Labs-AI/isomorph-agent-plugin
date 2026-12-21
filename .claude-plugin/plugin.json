@@ -2,10 +2,20 @@
   "name": "isomorph",
   "displayName": "Isomorph",
   "description": "Employees build internal apps with Claude Code, Codex or Cursor. Isomorph is how they share them: hosting, company sign-in and IT approval.",
+  "icon": "./.claude-plugin/icon.png",
   "version": "1.0.1",
-  "author": { "name": "Fourier AI Inc.", "url": "https://isomorph.ai" },
+  "author": {
+    "name": "Fourier AI Inc.",
+    "url": "https://isomorph.ai"
+  },
   "homepage": "https://isomorph.ai",
   "repository": "https://github.com/Fourier-Labs-AI/isomorph-agent-plugin",
   "license": "MIT",
-  "keywords": ["isomorph", "internal apps", "deploy", "company sign-in", "preview"]
+  "keywords": [
+    "isomorph",
+    "internal apps",
+    "deploy",
+    "company sign-in",
+    "preview"
+  ]
 }
