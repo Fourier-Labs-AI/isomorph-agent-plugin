@@ -9,6 +9,8 @@
     "url": "https://isomorph.ai"
   },
   "homepage": "https://isomorph.ai",
+  "documentationUrl": "https://github.com/Fourier-Labs-AI/isomorph-agent-plugin#readme",
+  "termsOfServiceUrl": "https://isomorph.ai/terms/",
   "repository": "https://github.com/Fourier-Labs-AI/isomorph-agent-plugin",
   "license": "MIT",
   "keywords": [
