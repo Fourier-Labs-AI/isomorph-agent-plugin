@@ -3,7 +3,7 @@
   "displayName": "Isomorph",
   "description": "Employees build internal apps with Claude Code, Codex or Cursor. Isomorph is how they share them: hosting, company sign-in and IT approval. Install the plugin, open your app's folder, and say \"Put this app on Isomorph as a private preview so my team can try it.\" The agent installs the isomorph CLI, opens a sign-in page (you sign in — it never asks for a password or key), and deploys a private preview only your company can open.",
   "icon": "./.claude-plugin/icon.png",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "author": {
     "name": "Fourier AI Inc.",
     "url": "https://isomorph.ai"
