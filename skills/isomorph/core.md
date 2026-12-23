@@ -129,6 +129,10 @@ Undo a release: `isomorph rollback --app-root . --json` lists the preview's vers
 
 In a chat app (Claude or ChatGPT on the web or desktop), a command that runs for minutes is cut off: add `--no-wait` to `isomorph deploy` and follow it with `isomorph status --app-root . --json` until it finishes; run an interrupted `isomorph data push` again without `--fresh`, and it carries on. When a command says Isomorph can't be reached from this computer, give the person that message as written and stop.
 
+## Several sessions on one app
+
+Several sessions on one app: each runs `isomorph save --app-root . --change "<what changed>" --json` after a piece of work; it saves the folder as the latest version without deploying, merging in other sessions' saves. Conflicts: fix the marked files, save again. `APP_NOT_SAVED_YET`: deploy once first; `SAVE_STILL_RUNNING` or `SAVE_FAILED`: save again. When ready, one session runs `isomorph apps update`, `isomorph check`, `isomorph deploy` and owns any failure.
+
 ## Error codes
 
 - `CONFIG_REQUIRED`: `isomorph setup <work-email>` (SKILL.md), or from `health`: upgrade the CLI, then `isomorph connect` again; `AUTH_REQUIRED`: `isomorph login`.
